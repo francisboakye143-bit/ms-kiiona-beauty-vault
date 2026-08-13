@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MS KIONA'S BEAUTY VAULT</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff5fa;
+    color: #321522;
+}
+
+header {
+    background: linear-gradient(135deg, #74164b, #e05a91);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 15px;
+}
+
+.box {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px #0002;
+}
+
+h2 {
+    color: #74164b;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+select,
+input {
+    width: 100%;
+    padding: 13px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+button {
+    border: none;
+    padding: 13px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.add {
+    width: 100%;
+    background: #74164b;
+    color: white;
+}
+
+.whatsapp {
+    width: 100%;
+    background: #25d366;
+    color: white;
+    font-size: 17px;
+}
+
+.remove {
+    background: #d9534f;
+    color: white;
+    padding: 7px 10px;
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid #eee;
+    padding: 12px 0;
+}
+
+.total {
+    font-size: 21px;
+    font-weight: bold;
+    color: #74164b;
+    margin-top: 15px;
+}
+
+.note {
+    background: #fce6f1;
+    padding: 12px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+footer {
+    background: #321522;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>MS KIONA'S BEAUTY VAULT</h1>
+
+<p>💇🏾‍♀️ Premium Wigs & Beauty Accessories</p>
+
+<p>📍 Kumasi-Asokwa</p>
+
+<p>📞 0596805745</p>
+
+</header>
+
+
+<div class="container">
+
+
+<!-- WIG ORDER -->
+
+<div class="box">
+
+<h2>💇🏾‍♀️ WIG MENU</h2>
+
+<label>Select Wig</label>
+
+<select id="wigSelect">
+
+<option value="">-- Select a Wig --</option>
+
+<option>Brazilian Body Wave</option>
+<option>Brazilian Straight</option>
+<option>Brazilian Deep Wave</option>
+<option>Brazilian Water Wave</option>
+<option>Brazilian Loose Wave</option>
+<option>Brazilian Curly</option>
+<option>Brazilian Kinky Curly</option>
+<option>Brazilian Bone Straight</option>
+<option>Brazilian Pixie</option>
+<option>Brazilian Bob</option>
+<option>Brazilian Frontal</option>
+<option>Brazilian Closure</option>
+
+<option>Peruvian Body Wave</option>
+<option>Peruvian Straight</option>
+<option>Peruvian Deep Wave</option>
+<option>Peruvian Water Wave</option>
+<option>Peruvian Loose Wave</option>
+<option>Peruvian Curly</option>
+<option>Peruvian Kinky Straight</option>
+<option>Peruvian Bob</option>
+<option>Peruvian Layered</option>
+<option>Peruvian Frontal</option>
+<option>Peruvian Closure</option>
+<option>Peruvian Pixie</option>
+
+<option>Malaysian Straight</option>
+<option>Malaysian Body Wave</option>
+<option>Malaysian Deep Wave</option>
+<option>Malaysian Water Wave</option>
+<option>Malaysian Curly</option>
+<option>Malaysian Kinky Straight</option>
+<option>Malaysian Bob</option>
+<option>Malaysian Layered</option>
+<option>Malaysian Frontal</option>
+<option>Malaysian Closure</option>
+
+<option>Cambodian Straight</option>
+<option>Cambodian Body Wave</option>
+<option>Cambodian Loose Wave</option>
+<option>Cambodian Deep Wave</option>
+<option>Cambodian Curly</option>
+<option>Cambodian Bob</option>
+
+<option>HD Lace Straight</option>
+<option>HD Lace Body Wave</option>
+<option>HD Lace Deep Wave</option>
+<option>HD Lace Water Wave</option>
+<option>HD Lace Curly</option>
+<option>HD Lace Bob</option>
+<option>HD Lace Layered</option>
+<option>HD Lace Frontal</option>
+
+<option>Transparent Lace Straight</option>
+<option>Transparent Lace Body Wave</option>
+<option>Transparent Lace Deep Wave</option>
+<option>Transparent Lace Curly</option>
+<option>Transparent Lace Bob</option>
+
+<option>Glueless Straight</option>
+<option>Glueless Body Wave</option>
+<option>Glueless Deep Wave</option>
+<option>Glueless Water Wave</option>
+<option>Glueless Curly</option>
+<option>Glueless Bob</option>
+<option>Glueless Pixie</option>
+<option>Glueless Layered</option>
+
+<option>13x4 Frontal Straight</option>
+<option>13x4 Frontal Body Wave</option>
+<option>13x4 Frontal Deep Wave</option>
+<option>13x4 Frontal Water Wave</option>
+<option>13x4 Frontal Curly</option>
+
+<option>13x6 Frontal Straight</option>
+<option>13x6 Frontal Body Wave</option>
+<option>13x6 Frontal Deep Wave</option>
+<option>13x6 Frontal Curly</option>
+
+<option>4x4 Closure Straight</option>
+<option>4x4 Closure Body Wave</option>
+<option>4x4 Closure Deep Wave</option>
+<option>4x4 Closure Water Wave</option>
+
+<option>5x5 Closure Straight</option>
+<option>5x5 Closure Body Wave</option>
+<option>5x5 Closure Deep Wave</option>
+
+<option>6x6 Closure Body Wave</option>
+<option>6x6 Closure Deep Wave</option>
+
+<option>Lace Front Bob</option>
+<option>Lace Front Shoulder Length</option>
+<option>Lace Front Long Straight</option>
+<option>Lace Front Long Body Wave</option>
+<option>Lace Front Long Deep Wave</option>
+<option>Lace Front Water Wave</option>
+<option>Lace Front Curly</option>
+
+<option>Short Curly Wig</option>
+<option>Short Straight Wig</option>
+<option>Short Bob Wig</option>
+<option>Short Layered Wig</option>
+
+<option>Long Straight Wig</option>
+<option>Long Body Wave Wig</option>
+<option>Long Deep Wave Wig</option>
+<option>Long Water Wave Wig</option>
+<option>Long Curly Wig</option>
+
+<option>Ombre Body Wave</option>
+<option>Ombre Straight</option>
+<option>Ombre Deep Wave</option>
+<option>Ombre Curly</option>
+<option>Ombre Water Wave</option>
+
+</select>
+
+
+<label>Quantity</label>
+
+<input
+type="number"
+id="wigQuantity"
+value="1"
+min="1"
+>
+
+
+<button class="add" onclick="addWig()">
+➕ ADD WIG TO ORDER
+</button>
+
+</div>
+
+
+
+<!-- TOOLS -->
+
+<div class="box">
+
+<h2>🧰 WIG TOOLS & ACCESSORIES</h2>
+
+<label>Select Wig Tool</label>
+
+<select id="toolSelect">
+
+<option value="">-- Select Tool --</option>
+
+<option>Wig Cap</option>
+<option>Adjustable Wig Cap</option>
+<option>Mesh Wig Cap</option>
+<option>Stocking Wig Cap</option>
+<option>Wig Grip Band</option>
+<option>Velvet Wig Grip</option>
+<option>Wig Stand</option>
+<option>Tripod Wig Stand</option>
+<option>Tabletop Wig Stand</option>
+<option>Mannequin Head</option>
+<option>Canvas Mannequin Head</option>
+<option>Mannequin Stand</option>
+<option>T-Pins</option>
+<option>C-Shape Pins</option>
+<option>Wig Clips</option>
+<option>Snap Clips</option>
+<option>Wig Combs</option>
+<option>Wig Comb Set</option>
+<option>Rat Tail Comb</option>
+<option>Wide Tooth Comb</option>
+<option>Edge Brush</option>
+<option>Baby Hair Brush</option>
+<option>Wig Brush</option>
+<option>Detangling Brush</option>
+<option>Wig Scissors</option>
+<option>Hair Cutting Scissors</option>
+<option>Thinning Scissors</option>
+<option>Razor Comb</option>
+<option>Wig Shaver</option>
+<option>Hair Clips</option>
+<option>Sectioning Clips</option>
+<option>Spray Bottle</option>
+<option>Wig Shampoo</option>
+<option>Wig Conditioner</option>
+<option>Wig Mousse</option>
+<option>Wig Styling Gel</option>
+<option>Wig Holding Spray</option>
+<option>Lace Tint Spray</option>
+<option>Lace Tint Mousse</option>
+<option>Wig Adhesive</option>
+<option>Wig Glue</option>
+<option>Wig Tape</option>
+<option>Adhesive Remover</option>
+<option>Lace Melting Band</option>
+<option>Hot Comb</option>
+<option>Mini Hot Comb</option>
+<option>Hair Dryer</option>
+<option>Heat Protectant</option>
+<option>Wig Storage Bag</option>
+<option>Wig Storage Box</option>
+
+</select>
+
+
+<label>Quantity</label>
+
+<input
+type="number"
+id="toolQuantity"
+value="1"
+min="1"
+>
+
+
+<button class="add" onclick="addTool()">
+➕ ADD TOOL TO ORDER
+</button>
+
+</div>
+
+
+
+<!-- ORDER SUMMARY -->
+
+<div class="box">
+
+<h2>🛒 YOUR ORDER</h2>
+
+<div id="orderList">
+
+<p>No items selected yet.</p>
+
+</div>
+
+
+<div class="total">
+
+Total Items:
+<span id="totalItems">0</span>
+
+</div>
+
+</div>
+
+
+
+<!-- CUSTOMER DETAILS -->
+
+<div class="box">
+
+<h2>📦 CUSTOMER DETAILS</h2>
+
+
+<label>Customer Name</label>
+
+<input
+type="text"
+id="customerName"
+placeholder="Enter your name"
+>
+
+
+<label>Phone Number</label>
+
+<input
+type="tel"
+id="customerPhone"
+placeholder="Enter your phone number"
+>
+
+
+<label>Delivery / Pickup Location</label>
+
+<input
+type="text"
+id="customerLocation"
+placeholder="Enter your location"
+>
+
+
+<div class="note">
+
+<strong>📌 Note:</strong>
+
+Your order will be sent directly to
+MS KIONA'S BEAUTY VAULT through WhatsApp.
+The shop will confirm availability and price.
+
+</div>
+
+
+<button
+class="whatsapp"
+onclick="sendOrder()">
+
+📲 ORDER ON WHATSAPP
+
+</button>
+
+</div>
+
+
+<!-- WEBSITE LINK -->
+
+<div class="box">
+
+<h2>🌐 ONLINE STORE LINK</h2>
+
+<p>
+Share this website with customers through WhatsApp:
+</p>
+
+<a
+id="websiteLink"
+href="YOUR-GITHUB-PAGES-LINK-HERE"
+target="_blank">
+
+Open MS KIONA'S BEAUTY VAULT
+
+</a>
+
+</div>
+
+
+</div>
+
+
+
+<footer>
+
+MS KIONA'S BEAUTY VAULT
+
+<br><br>
+
+📍 Kumasi-Asokwa
+
+<br>
+
+📞 0596805745
+
+<br><br>
+
+© 2026 All Rights Reserved
+
+</footer>
+
+
+
+<script>
+
+/* ================================
+   ORDER ARRAY
+================================ */
+
+let order = [];
+
+
+/* ================================
+   ADD WIG
+================================ */
+
+function addWig() {
+
+    let wig =
+        document.getElementById("wigSelect").value;
+
+    let quantity =
+        parseInt(
+            document.getElementById("wigQuantity").value
+        );
+
+
+    if (wig === "") {
+
+        alert("Please select a wig.");
+
+        return;
+
+    }
+
+
+    if (quantity < 1) {
+
+        alert("Quantity must be at least 1.");
+
+        return;
+
+    }
+
+
+    addItem(wig, quantity, "Wig");
+
+}
+
+
+/* ================================
+   ADD TOOL
+================================ */
+
+function addTool() {
+
+    let tool =
+        document.getElementById("toolSelect").value;
+
+    let quantity =
+        parseInt(
+            document.getElementById("toolQuantity").value
+        );
+
+
+    if (tool === "") {
+
+        alert("Please select a wig tool.");
+
+        return;
+
+    }
+
+
+    if (quantity < 1) {
+
+        alert("Quantity must be at least 1.");
+
+        return;
+
+    }
+
+
+    addItem(tool, quantity, "Wig Tool");
+
+}
+
+
+/* ================================
+   ADD ITEM
+================================ */
+
+function addItem(name, quantity, type) {
+
+    let existing =
+        order.find(
+            item =>
+            item.name === name &&
+            item.type === type
+        );
+
+
+    if (existing) {
+
+        existing.quantity += quantity;
+
+    } else {
+
+        order.push({
+
+            name: name,
+
+            quantity: quantity,
+
+            type: type
+
+        });
+
+    }
+
+
+    displayOrder();
+
+}
+
+
+/* ================================
+   DISPLAY ORDER
+================================ */
+
+function displayOrder() {
+
+    let list =
+        document.getElementById("orderList");
+
+
+    if (order.length === 0) {
+
+        list.innerHTML =
+            "<p>No items selected yet.</p>";
+
+        document.getElementById(
+            "totalItems"
+        ).textContent = "0";
+
+        return;
+
+    }
+
+
+    list.innerHTML = "";
+
+
+    let total = 0;
+
+
+    order.forEach((item, index) => {
+
+        total += item.quantity;
+
+
+        let div =
+            document.createElement("div");
+
+
+        div.className = "order-item";
+
+
+        div.innerHTML = `
+
+            <div>
+
+                <strong>
+                    ${item.name}
+                </strong>
+
+                <br>
+
+                ${item.type}
+
+                <br>
+
+                Quantity:
+                ${item.quantity}
+
+            </div>
+
+
+            <button
+            class="remove"
+            onclick="removeItem(${index})">
+
+                Remove
+
+            </button>
+
+        `;
+
+
+        list.appendChild(div);
+
+    });
+
+
+    document.getElementById(
+        "totalItems"
+    ).textContent = total;
+
+}
+
+
+/* ================================
+   REMOVE ITEM
+================================ */
+
+function removeItem(index) {
+
+    order.splice(index, 1);
+
+    displayOrder();
+
+}
+
+
+/* ================================
+   SEND WHATSAPP ORDER
+================================ */
+
+function sendOrder() {
+
+    if (order.length === 0) {
+
+        alert(
+            "Please select at least one item."
+        );
+
+        return;
+
+    }
+
+
+    let name =
+        document
+        .getElementById("customerName")
+        .value.trim();
+
+
+    let phone =
+        document
+        .getElementById("customerPhone")
+        .value.trim();
+
+
+    let location =
+        document
+        .getElementById("customerLocation")
+        .value.trim();
+
+
+    if (
+        name === "" ||
+        phone === "" ||
+        location === ""
+    ) {
+
+        alert(
+            "Please complete all customer details."
+        );
+
+        return;
+
+    }
+
+
+    let message =
+        "Hello MS KIONA'S BEAUTY VAULT,%0A%0A";
+
+
+    message +=
+        "I would like to place an order.%0A%0A";
+
+
+    message +=
+        "CUSTOMER DETAILS%0A";
+
+    message +=
+        "Name: " +
+        encodeURIComponent(name) +
+        "%0A";
+
+    message +=
+        "Phone: " +
+        encodeURIComponent(phone) +
+        "%0A";
+
+    message +=
+        "Location: " +
+        encodeURIComponent(location) +
+        "%0A%0A";
+
+
+    message +=
+        "ORDER ITEMS%0A";
+
+
+    order.forEach((item, index) => {
+
+        message +=
+            (index + 1) +
+            ". " +
+            encodeURIComponent(item.name) +
+            " - Quantity: " +
+            item.quantity +
+            "%0A";
+
+    });
+
+
+    message +=
+        "%0APlease confirm availability and the total price.";
+
+
+    /*
+       SHOP WHATSAPP NUMBER
+       0596805745
+       Ghana international format:
+       233596805745
+    */
+
+    let shopWhatsApp =
+        "233596805745";
+
+
+    let whatsappURL =
+        "https://wa.me/" +
+        shopWhatsApp +
+        "?text=" +
+        message;
+
+
+    window.open(
+        whatsappURL,
+        "_blank"
+    );
+
+}
+
+</script>
+
+</body>
+</html>
